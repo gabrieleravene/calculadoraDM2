@@ -31,5 +31,6 @@ O cálculo é feito por meio de um sistema de pontuação, que leva em considera
 O programa faz uma série de perguntas ao usuário pelo terminal e vai somando pontos conforme as respostas, seguindo faixas de risco pré-definidas para cada fator. Ao final, exibe a classificação de risco correspondente à pontuação total.
 
 <h2>Tecnologia utilizada</h2>
+
 > - Python 3
 </ol>
