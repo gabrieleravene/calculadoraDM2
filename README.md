@@ -1,6 +1,6 @@
 <h1> Calculadora de Risco de Diabetes Mellitus Tipo 2 </h1>
 
-Programa desenvolvido em Python que estima o risco de um indivíduo desenvolver Diabetes Mellitus tipo 2, com base no **[FINDRISC (Finnish diabetes risk score)]** (https://www.mdcalc.com/calc/4000/findrisc-finnish-diabetes-risk-score), por meio da avaliação de fatores de risco clínicos e comportamentais.
+Programa desenvolvido em Python que estima o risco de um indivíduo desenvolver Diabetes Mellitus tipo 2 com base no **[FINDRISC]** (https://www.mdcalc.com/calc/4000/findrisc-finnish-diabetes-risk-score), um questionário que realiza avaliação através de fatores de risco clínicos e comportamentais.
 Sua aplicação é simples, não invasiva e amplamente utilizada em contextos de rastreamento populacional e atenção primária.
 
 Este projeto é para **fins educacionais**, com o intuito de praticar lógica de programação e sua aplicação a ciências da saúde.
@@ -20,17 +20,17 @@ O cálculo é feito por meio de um sistema de pontuação, que leva em considera
 <h2>Como executar</h2>
 
 <ol> <li>Clone o repostiório:</li>
-  ```
+<code>
      git clone https://github.com/gabrieleravene/calculadoraDM2.git
-  ```
+</code>
   <li>Acesse a pasta do arquivo:</li>
-  ```
+<code>
      cd calculadoraDM2
-  ```
+</code>
   <li>Execute o script:</li>
-  ```
+<code>
   python calculadora.py
-  ```
+</code>
 </ol>
 
 <h2>Como funciona</h2>
@@ -40,4 +40,3 @@ O programa faz uma série de perguntas ao usuário pelo terminal e vai somando p
 <ol>
   <li>Python 3</li>
 </ol>
-
